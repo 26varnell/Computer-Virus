@@ -1,0 +1,114 @@
+<!doctype html>
+</html>
+  <head>
+    <title>Coputer Viruses</title>
+    </head>
+    </body>
+
+    <h1>Computer Viruses</h1>
+    <nav>
+      <a href="index.html">Viruses</a>
+      <a href="trojan.html">Trojan Horse</a>
+      <a href="worm.html">Worm Malware</a>
+    </nav>
+
+    <img src="computervirus.htm" alt="Coputer Virus" width="300">
+  
+<h2>What Is a Computer Virus?</h2>
+<p>
+  A computer virus is a type of malicious software designedto spread from one computer to another.
+  It often attaches itself to legitimate files or programs and activates when the user runs the infected file. 
+  Once active, a virus can corrupt data, slow down systems, or cause programs to crash.
+</p>
+
+<p>
+In cybersecurity, computer viruses highlight the importance of user awareness and protective software.
+Antivirus programs, firewalls, and safe browsing habits help prevent viruses from spreading. 
+Without proper security measures, viruses can lead to data loss, identity theft, and system damage
+</p>
+
+<p>
+Learn more about computer viruses here:
+<a href="https.://www.kaspersky.com/resource-center/threats/ computer-viruses"target=_blank">Kaspersky: Computer Viruses</a>
+</p>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trojan Horse Virus</title>
+</head>
+<body>
+
+  <h1>Trojan Horse Virus</h1>
+
+  <nav>
+    <a href="index.html">Viruses</a> |
+    <a href="trojan.html">Trojan Horse</a> |
+    <a href="worm.html">Worm Malware</a>
+  </nav>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Trojan_horse_illustration.svg"
+       alt="Trojan horse virus concept" width="300">
+
+  <h2>What Is a Trojan Horse?</h2>
+  <p>
+    A Trojan horse virus is a type of malware that disguises itself as legitimate software.
+    Unlike viruses, Trojans do not replicate on their own.
+    Instead, they trick users into downloading them by pretending to be helpful programs or files.
+  </p>
+
+  <p>
+    Trojan horses are a major concern in cybersecurity because they often create backdoors for hackers.
+    These backdoors allow attackers to steal personal information, spy on users, or take control of systems.
+    Cybersecurity practices such as downloading software only from trusted sources help reduce Trojan attacks.
+  </p>
+
+  <p>
+    More information can be found at:
+    <a href="https://www.cisa.gov/trojan-horse"
+       target="_blank">CISA: Trojan Horse Malware</a>
+  </p>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Worm Malware</title>
+</head>
+<body>
+
+  <h1>Worm Malware</h1>
+
+  <nav>
+    <a href="index.html">Viruses</a> |
+    <a href="trojan.html">Trojan Horse</a> |
+    <a href="worm.html">Worm Malware</a>
+  </nav>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Computer_worm.svg"
+       alt="Worm malware illustration" width="300">
+
+  <h2>What Is a Computer Worm?</h2>
+  <p>
+    A computer worm is a type of malware that spreads automatically across networks without user interaction.
+    Worms exploit security vulnerabilities to copy themselves from one device to another, often very quickly.
+    This can cause networks to slow down or completely fail.
+  </p>
+
+  <p>
+    In cybersecurity, worms demonstrate the importance of keeping systems updated.
+    Security patches and network monitoring tools help prevent worms from spreading.
+    Because worms can spread rapidly, they pose serious risks to businesses and organizations.
+  </p>
+
+  <p>
+    Additional reading:
+    <a href="https://www.cloudflare.com/learning/security/threats/what-is-a-computer-worm/"
+       target="_blank">Cloudflare: What Is a Computer Worm?</a>
+  </p>
+
+</body>
+</html>
